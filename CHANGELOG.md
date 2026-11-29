@@ -6,6 +6,57 @@ This is the curated, plain-English changelog — it highlights what changes for 
 
 ---
 
+## v0.46.9 Faster pilot voices, scoring per position, radar sizes and fixes
+
+Pilots answer sooner, each position in multisector now scores its own part of a flight, and the radar has new size settings.
+
+**Controls**
+- Pilots start speaking sooner: a readback or call is made in parts, and the first part plays while the rest is still being made.
+- The first voice instruction of a session is as fast as the later ones. Before, it could take about 3 seconds.
+- Pilot calls wait for the readback of your last instruction to finish (at most 3 seconds).
+- A readback is only heard on the frequency the aircraft is on, not on the next controller's.
+- Voice: "call <station> <frequency>" is understood as a frequency change, the same as "contact".
+- Voice: "climb FL100 and expedite" now works. A plain "expedite" takes the direction of the level change it comes with.
+- The AMAN zoom is set as a modifier key plus the mouse wheel (Alt by default).
+- Remote TID: only devices on your local network can connect, five wrong codes in a minute block that device for a minute, and a paired device reconnects by itself after a restart.
+
+**Approach**
+- Two departures released by the tower are not counted as a loss of separation with each other until radar separation starts: once they are 3 NM apart on two radar sweeps with both more than 5 NM from the airport, or once approach turns one of them towards the other. A go-around from the tower counts as a departure here.
+- Fixed: a go-around instructed by the arrival director was handed back to the feeder.
+- Fixed: a departure with a COSYS Departure Release on a standard heading could climb out on runway heading instead.
+
+**Traffic**
+- Fixed: in Offline Real World, a flight listed twice in the schedule could sit READY at its runway for about 20 minutes with a new TOBT.
+
+**Radar and screens**
+- Waypoints: new SYMBOL and TEXT size sliders for each group, with REVERT SIZE.
+- LVL RESTRICTIONS and Airspace Restriction Labels: a new LABEL SIZE setting.
+- New LOCALIZER LENGTH setting (10 to 25 NM) for the landing runways. The localizer marks are now at 10 and 20 NM.
+- An aircraft's label is full size when you are anywhere later in its chain of controllers, also when you are not the next one.
+- Traffic of a neighbouring airport (Rotterdam) follows the NEIGHBOURS' LABELS setting, also when you control the whole sector.
+- The NTZ outline is a single thin line again. Before, it could look doubled.
+- COSYS: an accepted Request Sector shows the green ACTIVE background.
+
+**Career**
+- Multisector: an arrival gives 5 points to the feeder and 5 to the arrival director, 10 if you work both. Departures and transfers give 5 while you hold only a feeder position.
+- Steam leaderboards have a points per aircraft board next to the total. The leaderboard window shows PER AIRCRAFT by default, with TOTAL as the other choice.
+- Sessions played in multiplayer now show in the career's MULTIPLAYER view.
+
+**Multiplayer**
+- FINAL SPACING LINES (TBS), TRAFFIC PRELOAD and START PAUSED are set by the host for everyone in the session.
+- Fixed: after a player sent an F8 report and pressed RESUME, the session could stay paused.
+- A host without a position no longer holds up the pause.
+- Fixed: a joined player's AMAN and DMAN slots could be slightly off the host's and were corrected every few seconds.
+
+**Crash reports**
+- Windows uses Vulkan again, with Direct3D 12 as the fallback. A PC that crashed on Vulkan's window error switches to Direct3D 12 at the next start.
+- The radar skips lines and circles with invalid points, a guard against a crash seen on Linux.
+- A freeze right after the speech model loads now leaves a crash report.
+- Linux: the crash report says how the previous session ended, also when the game was killed.
+- The autosave is written safely, so a crash while saving leaves the previous autosave intact.
+
+---
+
 ## v0.46.8 Arrival positions by runway, runway 22 combinations and fixes
 
 The arrival positions at Amsterdam now each work their own runways, and runway 22 can be combined with more runways.
