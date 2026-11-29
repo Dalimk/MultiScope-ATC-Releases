@@ -13,7 +13,7 @@ Pilots answer sooner, each position in multisector now scores its own part of a 
 **Controls**
 - Pilots start speaking sooner: a readback or call is made in parts, and the first part plays while the rest is still being made.
 - The first voice instruction of a session is as fast as the later ones. Before, it could take about 3 seconds.
-- Pilot calls wait for the readback of your last instruction to finish (at most 3 seconds).
+- After a voice instruction, the pilot you spoke to answers first. Other pilots hold their own calls (check-ins, reports, requests) for up to 3 seconds.
 - A readback is only heard on the frequency the aircraft is on, not on the next controller's.
 - Voice: "call <station> <frequency>" is understood as a frequency change, the same as "contact".
 - Voice: "climb FL100 and expedite" now works. A plain "expedite" takes the direction of the level change it comes with.
