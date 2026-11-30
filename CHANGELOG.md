@@ -6,6 +6,20 @@ This is the curated, plain-English changelog — it highlights what changes for 
 
 ---
 
+## v0.46.9.1 Report passing a fix, say again and QNH 1000
+
+A small voice update with one new instruction, and better information for multiplayer reports.
+
+**Controls**
+- Voice: new instruction "report passing <fix>" (or "report over <fix>"). The pilot answers "Wilco" and calls you when passing the fix, for example "KLC66B passing alfa mike one six two". A pilot not flying to that fix answers "unable".
+- Voice: when the pilot asks you to say again, the voice bar turns red with NOT UNDERSTOOD. Before, it stayed green.
+- Voice: "QNH one thousand" is understood as QNH 1000, and pilots now say it that way too. "QNH one zero zero zero" still works.
+
+**Multiplayer**
+- When Steam refuses to create a lobby or drops a connection, the reason is now written to the game log, so an F8 report shows us what went wrong.
+
+---
+
 ## v0.46.9 Faster pilot voices, scoring per position, radar sizes and fixes
 
 Pilots answer sooner, each position in multisector now scores its own part of a flight, and the radar has new size settings.
