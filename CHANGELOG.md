@@ -6,6 +6,30 @@ This is the curated, plain-English changelog — it highlights what changes for 
 
 ---
 
+## v0.46.10 Speech graphics card test, COSYS counters and a long-session crash fix
+
+A stability update for long sessions and speech recognition, with COSYS replies that explain a refusal and two more speed phrases.
+
+**Controls**
+- Voice: "reduce two one eighty" is understood as "reduce to one eighty". Before, the pilot asked you to say again.
+- Voice: "one eighty till six" is understood as 180 knots until 6 miles, without "reduce" or "speed" in front.
+- Voice: "miles" may be left out after "until" or "till" in a speed instruction.
+
+**Approach**
+- COSYS: when the Feeder cannot accept an "Aircraft on frequency" request because of traffic you do not control, it looks for a heading that keeps the aircraft clear: the heading you asked for, or else its downwind heading. If one works, the Feeder replies COUNTER with that heading. Before, it replied DENIED.
+- COSYS: a DENIED reply shows the reason below it, for example TFC KLM1662 for the aircraft in the way, TOO FAR or NOT NO 1.
+
+**Radar and screens**
+- Measure lines are saved with the game. They come back after loading a save and when you take over from a replay.
+- Fixed: a replay showed a loss of separation between two departures the tower had released, where the game itself did not count one.
+
+**Crash reports**
+- Fixed: a crash after 6 to 9 hours of play, caused by a bug in the game engine.
+- On Windows and Linux, the graphics card is tested for speech recognition in a separate copy of the game before speech starts on it, at the first start and after a driver update. If the driver crashes or hangs, only the test ends and speech runs on the processor.
+- While the game is paused, the radar is drawn 10 times a second instead of every frame.
+
+---
+
 ## v0.46.9.1 Report passing a fix, say again and QNH 1000
 
 A small voice update with one new instruction, and better information for multiplayer reports.
