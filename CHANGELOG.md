@@ -6,6 +6,35 @@ This is the curated, plain-English changelog — it highlights what changes for 
 
 ---
 
+## v0.46.11 Patch Notes
+
+Multiplayer invites now come from friends only by default, with fixes for parallel approaches, COSYS and voice.
+
+**Controls**
+- Voice: "one eighty until six" straight after the callsign is understood. Before, the game could take the speed for part of the callsign and drop the instruction.
+- Voice: when speech recognition hears "one eighty" as "one eight" before "until", "till" or "knots", the game reads it as 180.
+- Voice: MERMAID callsigns are understood when speech recognition hears them as "KLM eight".
+- Voice: an airline's alternative spoken name can no longer match a different flight's callsign, for example KLM8744 against MERMAID.
+
+**Approach**
+- Fixed: an arrival for the lower runway of two parallel runways (18R beside 18C, 36R beside 36C) could fly its downwind and base at the other runway's join altitude.
+- Fixed: an arrival kept below the parallel stream could climb back up beside it once the other aircraft was established on the localizer.
+- COSYS: the ACC now refuses an Inbound Procedure for one aircraft with a runway other than its own, with the reason FOR RWY and its runway (for example FOR RWY 18C). Before, it was accepted and shown as IN FORCE but never applied.
+
+**Radar and screens**
+- The settings tab CAREER is now called PROFILE.
+- The window modes are now called WINDOWED, FULLSCREEN and FULLSCREEN (EXCLUSIVE).
+
+**Multiplayer**
+- Invites only pop up from your Steam or Discord friends. A new setting, SETTINGS > PROFILE > MULTIPLAYER INVITES, can be set to ANYONE. Before, an invite posted in a Discord channel popped up for everyone who could see it.
+- An invite shows whether it came through Steam or Discord.
+
+**Crash reports**
+- A crash report now includes Discord's log from the session that crashed.
+- On Windows, a crash report names the program file the crash happened in when it was not the game itself.
+
+---
+
 ## v0.46.10 Speech graphics card test, COSYS counters and a long-session crash fix
 
 A stability update for long sessions and speech recognition, with COSYS replies that explain a refusal and two more speed phrases.
