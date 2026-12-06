@@ -21,20 +21,22 @@ Holding stacks and arrival sequencing in area control, departure climbs and inte
 - The range buttons and F6 / F7 zoom on the radar centre.
 
 **Area control (multisector)**
-- The ACC sequences arrivals in the order of the AMAN's slots.
-- The AMAN moves an arrival that is clearly in front (2 NM nearer) into the earlier slot.
-- The AMAN can swap two arrivals' slots when the two together hold less.
-- An arrival on its way to a holding stack is slowed down to reach it at its expected approach time.
-- An arrival that no longer needs to hold leaves the stack and is cleared to its IAF crossing level.
-- Aircraft in a holding stack descend one level at a time as soon as the level below is free.
+- Fixed: an arrival the AMAN had slotted first could be sequenced behind one slotted after it.
+- The AMAN gives the earlier slot to an arrival that is clearly in front (2 NM nearer).
+- The AMAN swaps two arrivals' slots when the two together hold less.
+- Fixed: an arrival on its way to a holding stack was given its own speed back at 25 NM and then held longer.
+- Fixed: an arrival that no longer needed to hold could stay in the stack.
+- Fixed: an arrival turning back direct to its IAF could drop out of its AMAN stack.
+- Fixed: aircraft in a holding stack descended in steps of 2000 ft instead of one level at a time.
+- Fixed: an aircraft released from a stack above the bottom level was not stepped down further.
 - Fixed: an aircraft in a stack could be kept high above an inbound that was well clear of it.
 - Fixed: a new aircraft in a stack could be cleared down through one beside it.
-- An arrival is kept a level above another while their tracks meet within 5 NM.
-- An arrival that cannot be spaced even with the biggest vector is kept a level above the one ahead.
+- Fixed: an arrival could descend through a lower arrival behind it.
+- Fixed: two arrivals could be cleared to the same level with their tracks crossing.
+- Fixed: an arrival that could not be spaced even with the biggest vector crossed the IAF at the same level as the one ahead.
 - Fixed: two arrivals to the same IAF closer than 5 NM could cross it at the same level.
 - Fixed: an arrival near the handover could be given a different speed every few seconds.
 - Near the handover an arrival is slowed below 250 knots only when needed for 5 NM spacing, and never below 220 knots.
-- ACC headings are checked over the next 5 NM past the turn (was 20 NM).
 - Fixed: an arrival near the airspace edge or a departure exit was refused all but the smallest turns.
 - IAF crossing levels at SUGOL: FL070-075 for 18R and FL075-085 for 18C (was FL090-100).
 
