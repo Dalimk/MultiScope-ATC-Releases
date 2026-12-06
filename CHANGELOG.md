@@ -6,6 +6,67 @@ This is the curated, plain-English changelog — it highlights what changes for 
 
 ---
 
+## v0.46.12 Patch Notes
+
+Holding stacks and arrival sequencing in area control, departure climbs and intervals, pilot voice, radar zoom and a simpler settings layout.
+
+**Controls**
+- The pilot now reads back the frequency when switching to another station.
+- Voice: "reduce speed until" is accepted for a fix on the runway transition, such as TIDVO on TRANS27.
+- Voice: "report final approach speed" is answered with the aircraft's final approach speed.
+- Fixed: the pilot could stay on the frequency for good when the sound output stopped playing.
+- If the chosen sound output does not play, pilot audio switches to the default output for the session and the voice bar says so.
+- Fixed: a short freeze of the game could cut off a pilot readback on a slow PC.
+- The mouse wheel and a pinch zoom on the cursor.
+- The range buttons and F6 / F7 zoom on the radar centre.
+
+**Area control (multisector)**
+- The ACC sequences arrivals in the order of the AMAN's slots.
+- The AMAN moves an arrival that is clearly in front (2 NM nearer) into the earlier slot.
+- The AMAN can swap two arrivals' slots when the two together hold less.
+- An arrival on its way to a holding stack is slowed down to reach it at its expected approach time.
+- An arrival that no longer needs to hold leaves the stack and is cleared to its IAF crossing level.
+- Aircraft in a holding stack descend one level at a time as soon as the level below is free.
+- Fixed: an aircraft in a stack could be kept high above an inbound that was well clear of it.
+- Fixed: a new aircraft in a stack could be cleared down through one beside it.
+- An arrival is kept a level above another while their tracks meet within 5 NM.
+- An arrival that cannot be spaced even with the biggest vector is kept a level above the one ahead.
+- Fixed: two arrivals to the same IAF closer than 5 NM could cross it at the same level.
+- Fixed: an arrival near the handover could be given a different speed every few seconds.
+- Near the handover an arrival is slowed below 250 knots only when needed for 5 NM spacing, and never below 220 knots.
+- ACC headings are checked over the next 5 NM past the turn (was 20 NM).
+- Fixed: an arrival near the airspace edge or a departure exit was refused all but the smallest turns.
+- IAF crossing levels at SUGOL: FL070-075 for 18R and FL075-085 for 18C (was FL090-100).
+
+**Approach**
+- Departures climb over an arrival above them when their own climb, a steeper climb or an expedite gets them 1500 ft above it in time.
+- A departure is held at FL060 below such an arrival only when none of those works.
+- The spacing bars pick the aircraft that lands next, by its time along the path it is flying.
+- Fixed: a follower could go around for wake turbulence behind an aircraft that was still turning onto the final.
+- "Speed until N miles final" now measures along the localizer.
+- An aircraft on a downwind or base closer than N miles keeps its speed until it is on the final N miles out.
+- Arrival descents, speeds and timings use one shared estimate of each aircraft's path to the runway.
+
+**Traffic**
+- Departures accelerate from 500 ft above the field (was 1000 ft) and gain speed faster up to FL150.
+- New departure intervals: 60 seconds when tracks diverge within 5 NM, 80 seconds within 8 NM, otherwise 90 seconds.
+
+**Radar and screens**
+- The AMAN window and the PTL info text keep their position between games.
+- Fixed: an AMAN window placed at the left edge came back in the middle of the screen.
+- A collapsed AMAN, DMAN, departure list or COSYS window stays where it is.
+- Fixed: an "after a fix" instruction could disappear from the label when an aircraft was handed to you with auto label off.
+- New setting: SYMBOL SIZE for the aircraft symbol, beside TEXT SIZE under LABEL SIZE.
+- New settings: MEASURE TEXT SIZE and MEASURE COLOUR for the measure tool, with a preview.
+- CURSOR is now under CONTROLS > MOUSE SETTINGS.
+- Each settings card has one REVERT button, shown only when a setting in it differs from its default.
+- Settings decided by the DIFFICULTY preset have no REVERT of their own.
+- The difficulty returns to its preset once every setting matches it again.
+- All settings rows have the same height and layout.
+- Plainer descriptions of the game modes on the New Game screen.
+
+---
+
 ## v0.46.11 Patch Notes
 
 Multiplayer invites, parallel approaches, COSYS, voice, settings names and crash reports.
