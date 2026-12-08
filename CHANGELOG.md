@@ -6,6 +6,43 @@ This is the curated, plain-English changelog — it highlights what changes for 
 
 ---
 
+## v0.46.13 Patch Notes
+
+Voice clearances, the area control transfer speed, approach patterns beside a closing runway, an idle pause, career and achievement fixes, and a Windows crash fix.
+
+**Controls**
+- Fixed: "cleared for the ILS approach" by voice was taken as "expect ILS".
+- Fixed: the readback preview in the settings made no sound when the settings were opened from the pause menu.
+- After 5 minutes without an instruction, the game pauses with LAST INSTRUCTION 5 MIN AGO.
+- The idle pause does not apply in multiplayer, lessons, replays or the waypoint editor.
+
+**Area control (multisector)**
+- Arrivals are handed to approach with 250 knots assigned, or 220 knots when slowed for separation.
+- Fixed: an arrival could be handed to approach on its own speed with no speed on its label.
+- IAF crossing levels at SUGOL are FL090-100 again for 18R and 18C.
+
+**Approach**
+- Beside a runway being closed, AUTO arrivals fly their own side of the final once that runway has no arrival within 3 minutes of theirs.
+- Fixed: with 18C closing, AUTO sent ARTIP arrivals for 18R across the 18R final to the west downwind.
+- Fixed: AUTO could keep instructing an arrival for a few seconds after handing it to you.
+
+**Career**
+- Career time and hours count only while you hold a position, and stop during the idle pause.
+- Fixed: a departure handed over below its transfer level, cleared only to a lower level, earned the continuous climb.
+- Fixed: after a replay's TAKE OVER, the recorded controller's landings and streaks counted for you.
+- Fixed: the Saturated tier of Traffic at once could unlock at the start of a game with high traffic rates.
+- Fixed: a hold cancelled straight away counted for Stack Manager.
+
+**Multiplayer**
+- After 5 minutes without an instruction, a yellow line counts down 60 seconds.
+- An instruction, a key press or a mouse click during the countdown keeps your positions.
+- When the countdown ends, your positions go to AUTO.
+
+**Crash reports**
+- Fixed: on Windows, a crash after the game could not redraw its window did not always switch the game to Direct3D 12 at the next start.
+
+---
+
 ## v0.46.12 Patch Notes
 
 Holding stacks and arrival sequencing in area control, departure climbs and intervals, pilot voice, radar zoom and a simpler settings layout.
