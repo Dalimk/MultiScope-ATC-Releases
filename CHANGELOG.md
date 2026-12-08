@@ -6,6 +6,29 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.13.1 Patch Notes
+
+Area control fixes for holding stacks, arrivals spaced behind each other at the IAF and the IAF crossing levels, and an approach fix for late base turns.
+
+**Area control (multisector)**
+- Fixed: two arrivals to the same holding stack could stay in the wrong order after the AMAN swapped their slots.
+- When area control cannot space an arrival behind the one ahead, it first asks the AMAN to swap them.
+- Fixed: an arrival could be stepped down in a holding stack through another arrival still on its way in.
+- Fixed: an arrival kept a level above the one ahead could lose that level too early.
+- When no level above fits below FL100, the arrival behind holds at the IAF.
+- Fixed: two arrivals to the same IAF could close inside 5 NM before area control reacted.
+- An arrival leaving a holding stack too close behind another is slowed to 220 knots, told to descend now, or kept a level above it.
+- Fixed: an arrival leaving a holding stack could descend through the one ahead.
+- Arrivals that reach the IAF crossing levels early continue their descent to FL070.
+- Fixed: an arrival could be climbed back up after descending below the IAF crossing levels.
+- Fixed: an arrival could fly level at FL090 for minutes before the IAF.
+- The AMAN and area control now expect each arrival over the IAF at the same time.
+
+**Approach**
+- Fixed: an arrival kept at a neighbouring airspace's level on its downwind could have its base turn held although it could still descend in time.
+
+---
+
 ## v0.46.13 Patch Notes
 
 Voice clearances, the area control transfer speed, approach patterns beside a closing runway, an idle pause, career and achievement fixes, and a Windows crash fix.
