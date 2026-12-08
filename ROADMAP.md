@@ -1,48 +1,125 @@
-# Roadmap
+# Roadmap: MultiScope ATC
 
-Where **MultiScope ATC** is heading. This is a high-level, plain-English view of what we're building and considering.
+This roadmap outlines the direction we're taking with MultiScope ATC. Our main priority is to build a complete and realistic simulation foundation that can support different ATC positions, sectors and airports in the future.
 
-It is **directional, not a promise**: priorities and timing change, and items may ship, shift or be dropped. There are no dates here. For what's already shipped, see the [changelog](CHANGELOG.md) and [releases](https://github.com/Dalimk/MultiScope-ATC-Releases/releases).
-
----
-
-## Current focus: Steam Early Access
-
-We're preparing for Steam Early Access, launching with Amsterdam Schiphol (EHAM). The core is in place, so the focus now is polish, stability and clearing the last known bugs.
+Priorities and timing may change as development progresses and we receive feedback from the community.
 
 ---
 
-## Recently shipped
+## Early Access – Available Now
 
-- **More natural voice control**: our own speech model, trained on ATC phraseology, more forgiving and more accurate, and running offline on your graphics card or processor (v0.34, v0.35).
-- **Phraseology trainer**, a guided introduction to radio calls for new controllers (v0.27.4).
-- **Pilot voices with regional accents**: 102 voices across 23 accent groups (v0.28, more voices in v0.35).
-- **COSYS sector coordination** with neighbouring sectors (v0.33, v0.35).
-- **Multi-sector play**, with AI controllers on the positions you don't take (v0.29, v0.33).
-- **More precise procedure flying**: proper fly-over vs fly-by waypoint behaviour, and cleaner dual-runway departures (v0.26.13).
-- **Interface polish**: improvements to controls, settings, the main menu and data-tag placement (v0.35).
+### Amsterdam Schiphol (EHAM) Approach Control
 
----
-
-## In progress
-
-- **Smarter AI controllers**: improving the AI Area Control (ACC) and Approach (APP) controllers that work the sectors you don't take.
-- **A better tutorial**: a more complete introduction for new controllers.
+- Single-sector and multisector gameplay
+- AI-controlled adjacent positions, including Amsterdam ACC, Schiphol Tower and Rotterdam Approach, with coordination between units
+- Multiplayer operations
+- COSYS coordination with adjacent units
+- Voice control
+- Published SIDs, STARs and ILS approaches
+- Aircraft performance modelling per aircraft type, including climb, descent, speed and turn rates
+- Simulation settings, including traffic rate and descent performance
+- Real-world traffic schedules
 
 ---
 
-## Planned
+## Phase 1 – Complete the Simulation Foundation
 
-- **Audible traffic and conflict alerts**, not just visual.
-- **More realistic top-of-descent**: descent planning from cruise level down to the entry points.
+Our first priority is to make the underlying simulation as complete and robust as possible. Rather than building individual positions as isolated features, we want to ensure that the core systems can support all of them.
+
+This includes expanding and refining systems such as:
+
+- Aircraft behaviour and performance modelling
+- Ground movement and runway operations
+- Traffic sequencing and separation
+- Coordination between ATC units and positions
+- Airspace, sector and procedure management
+- Weather and environmental conditions
+- AI controller capabilities
+- Multiplayer infrastructure and interactions
+
+The goal is to create a simulation where the same underlying systems can be used across different sectors and positions, without having to rebuild core functionality for every expansion.
 
 ---
 
-## Exploring (longer term)
+## Phase 2 – Expand ATC Positions
 
-- **Multiplayer**: controlling adjacent sectors together, with deeper Steam integration.
-- **Diversions**: aircraft diverting when they can't land.
-- **VFR traffic.**
+Once the simulation foundation is sufficiently mature, we'll expand the available positions at Amsterdam Schiphol.
+
+### Tower & Ground Expansion
+
+An optional expansion in which you take control of Schiphol Tower and Ground yourself.
+
+- Ground movement control
+- Taxi routing and stand management
+- Runway and ground operations
+- Tower control
+- COSYS coordination with Approach
+- VFR traffic
+
+### Area Control Expansion
+
+An optional expansion in which you take control of Amsterdam ACC sectors yourself.
+
+- Area Control sectors
+- En-route traffic management
+- Sector configuration and management
+- COSYS coordination with Approach
+- Multiple positions and sector configurations
+
+---
+
+## Phase 3 – Airport Development & Expansion
+
+Once the simulation supports the different ATC positions and their underlying systems, we want to explore expanding beyond Amsterdam Schiphol.
+
+Before opening this up to the community, we first want to develop another airport ourselves. This will allow us to identify the technical requirements, limitations and flexibility of the simulation when introducing a completely new airport.
+
+- Develop additional airports using the existing simulation framework
+- Identify the requirements and limitations of airport creation
+- Evaluate how procedures, airspace, sectors and infrastructure can be configured
+- Improve the underlying systems where necessary
+
+---
+
+## Phase 4 – Community Tools & Custom Airports
+
+If our own airport development process proves successful, we'd like to explore making the necessary tools available to the community.
+
+The long-term goal is to give players the ability to create and share their own airports and configurations.
+
+Potential features include:
+
+- Airport creation tools
+- Configurable runways, taxiways and stands
+- Custom airspace, sectors and procedures
+- Custom traffic flows and routes
+- Sharing and distributing community-created airports
+- Potential Steam Workshop integration
+
+This is something we'd love to explore, but its feasibility will depend on what we learn during our own airport development.
+
+---
+
+## Other Ideas
+
+Things we find interesting but haven't committed to yet:
+
+- Training and scenario editor
+- Live ADS-B traffic
+- Live weather
+- Navigraph integration
+- Advanced scenario customization
+- Community-created content
+
+---
+
+## A Note on Development
+
+MultiScope ATC is developed by a two-person team alongside other commitments. Building a realistic ATC simulation requires a lot of research, development and testing.
+
+We're deliberately prioritising the underlying simulation systems over simply adding more positions or airports. We believe this approach will give us a much stronger foundation for future expansions and potentially allow the community to become part of the development process as well.
+
+This roadmap represents our current direction, not fixed promises or release dates.
 
 ---
 
