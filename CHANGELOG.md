@@ -2,7 +2,7 @@
 
 Player-facing release notes for **MultiScope ATC**. Newest first.
 
-This is the curated, plain-English changelog — it highlights what changes for you as a controller. Minor internal and tooling work between these versions is not listed.
+This is the curated, plain-English changelog. It highlights what changes for you as a controller. Minor internal and tooling work between these versions is not listed.
 
 ---
 
