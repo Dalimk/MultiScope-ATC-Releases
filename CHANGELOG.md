@@ -6,6 +6,44 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.14 Patch Notes
+
+Pop-out windows for COSYS and the departure list, freely overlapping scope windows, column headers on the AMAN and DMAN, COSYS coordination fixes, and approach and descent fixes.
+
+**Area control (multisector)**
+- Conditions agreed on an "Aircraft on frequency" request are checked again just before they are given.
+- When agreed conditions are no longer safe, a new counter proposal is sent or the request is refused, and nothing is given.
+- Fixed: conditions you agreed to late could be given after the traffic had changed.
+- The AUTO Feeder now counters with a heading, a level or both.
+- The AUTO Feeder judges your requests on approach separation (3 NM and 1000 ft) instead of area control separation.
+- A refusal for traffic now names the aircraft in the way, for example TFC KLM123.
+- When a landing runway is taken out, COSYS counts the arrivals still to land on it as they land, and names the last one.
+- That count now also shows on a reduced inbound flow.
+- When the last arrival on a runway taken out has landed, the tower sends ARR RWY REMOVED / LAST ARRIVAL LANDED.
+
+**Approach**
+- Fixed: the AUTO feeder could release arrivals at SPL straight into a tight turn across the 18R final.
+- Arrivals released over SPL now stay on their track until their turn ends at least 5 NM from the final.
+- Fixed: an arrival sent direct to its base turn point could descend too slowly and reach the base turn too high.
+- Fixed: the distance to go for an arrival on its STAR to SPL was counted wrongly.
+
+**Radar and screens**
+- New: COSYS can be popped out into a window of its own, with the icon at the right of its title bar or by dragging it off the game's window.
+- New: the departure list can be popped out the same way.
+- New: COSYS has a stretch grip, like the AMAN and DMAN.
+- Popped-out windows can no longer be resized smaller than their content.
+- Fixed: a popped-out window could change size when moved to a screen with a different scaling.
+- Fixed: COSYS could dock back by itself right after being popped out.
+- The AMAN, DMAN, COSYS and departure list can now overlap. The one you click comes to the top.
+- These windows stay where you put them and no longer step aside for each other.
+- New default places: COSYS top right, the departure list bottom right, the AMAN top left and the DMAN bottom left.
+- The QUICK INFO box is drawn over the other windows and no longer moves them.
+- Stretch grips are always at the bottom, and the edge under the mouse follows it.
+- The AMAN and DMAN have a header row naming each column.
+- The AMAN runway side shows each arrival's expected approach time (EAT).
+
+---
+
 ## v0.46.13.1 Patch Notes
 
 Area control fixes for holding stacks, arrivals spaced behind each other at the IAF and the IAF crossing levels, and an approach fix for late base turns.
