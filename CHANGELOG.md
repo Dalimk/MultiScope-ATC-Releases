@@ -10,7 +10,11 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 Pop-out windows for COSYS and the departure list, freely overlapping scope windows, column headers on the AMAN and DMAN, COSYS coordination fixes, and approach and descent fixes.
 
-**Area control (multisector)**
+**Approach**
+- Fixed: the AUTO feeder could release arrivals at SPL straight into a tight turn across the 18R final.
+- Arrivals released over SPL now stay on their track until their turn ends at least 5 NM from the final.
+- Fixed: an arrival sent direct to its base turn point could descend too slowly and reach the base turn too high.
+- Fixed: the distance to go for an arrival on its STAR to SPL was counted wrongly.
 - Conditions agreed on an "Aircraft on frequency" request are checked again just before they are given.
 - When agreed conditions are no longer safe, a new counter proposal is sent or the request is refused, and nothing is given.
 - Fixed: conditions you agreed to late could be given after the traffic had changed.
@@ -20,12 +24,6 @@ Pop-out windows for COSYS and the departure list, freely overlapping scope windo
 - When a landing runway is taken out, COSYS counts the arrivals still to land on it as they land, and names the last one.
 - That count now also shows on a reduced inbound flow.
 - When the last arrival on a runway taken out has landed, the tower sends ARR RWY REMOVED / LAST ARRIVAL LANDED.
-
-**Approach**
-- Fixed: the AUTO feeder could release arrivals at SPL straight into a tight turn across the 18R final.
-- Arrivals released over SPL now stay on their track until their turn ends at least 5 NM from the final.
-- Fixed: an arrival sent direct to its base turn point could descend too slowly and reach the base turn too high.
-- Fixed: the distance to go for an arrival on its STAR to SPL was counted wrongly.
 
 **Radar and screens**
 - New: COSYS can be popped out into a window of its own, with the icon at the right of its title bar or by dragging it off the game's window.
