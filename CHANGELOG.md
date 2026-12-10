@@ -6,6 +6,34 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.15 Patch Notes
+
+Radar and side panel colours, "then" after a speed by voice, a radio training fix, and an area control fix for outbound transfers.
+
+**Controls**
+- By voice, "then" after a speed now holds the next instruction until the aircraft reaches that speed, for example "reduce speed 220 then descend 3000".
+- The pilot reads it back as "reduce two twenty, then descend three thousand".
+- Fixed: a speed and the instruction after "then" were flown at the same time.
+- Fixed: in radio training, "descend and maintain flight level nine zero, expedite descent" was marked wrong.
+- Radio training now shows a tip with the standard phrase, expedite first.
+
+**Area control (multisector)**
+- Fixed: area control refused or countered an outbound transfer because of a departure behind it inside the approach airspace.
+
+**Radar and screens**
+- New: RADAR BACKGROUND (Settings, RADAR): black, dark grey, light grey, beige or white.
+- On the light backgrounds, text and lines are drawn dark in their own colours.
+- New: SIDE PANEL light, with dark text on a beige background.
+- New: LABEL BACKGROUND, a coloured plate under each aircraft label.
+- New: BLIP & STEM COLOURS, your own colours for the blip and the label stem.
+- Blip, stem and label background colours can be set per flow with COLOUR BY FLOW, unselected and selected.
+- New: an OPACITY slider in the colour picker for label, blip, stem, background, measure, NTZ and LOC colours.
+- The colour settings show their colours and previews as they look on the chosen background.
+- The range buttons, the docked departure list and the windows docked at the bottom sit 8 px off the bottom of the screen.
+- The main menu radar always keeps its default look.
+
+---
+
 ## v0.46.14 Patch Notes
 
 Pop-out windows for COSYS and the departure list, freely overlapping scope windows, column headers on the AMAN and DMAN, COSYS coordination fixes, and approach and descent fixes.
