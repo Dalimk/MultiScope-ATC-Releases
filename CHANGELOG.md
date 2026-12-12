@@ -6,6 +6,60 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.16 Patch Notes
+
+Replay videos you can save or post on Discord, a new speech recognition model, holding and departure fixes, multiplayer reconnecting, and crash report fixes.
+
+**Controls**
+- New speech recognition model, better at the callsigns of every airline.
+- Korean Air callsigns are now recognised far more often.
+- By voice, "leave PAM heading two hundred" now turns after PAM.
+- Fixed: a heading said as a round hundred after "leave" or "after" a fix made the aircraft turn at once.
+
+**Area control (multisector)**
+- An arrival at a holding stack's level is now taken down below it.
+- A stack level that an earlier arrival will take is no longer given to an aircraft in the hold.
+- The AMAN now swaps two arrivals only when the swap saves a hold or at least a minute.
+- An aircraft cleared to within 1000 ft of a level now counts as taking that level.
+
+**Approach**
+- Departures are no longer climbed into the wake of an aircraft they follow, whichever runways the two use.
+- Fixed: an expedited departure could be cleared higher, then climb at its normal rate.
+- The expedite is given again with the new level when that level needs it.
+- Fixed: an arrival held for traffic at the hand-over could become yours at the start of a game with the conflict still to solve.
+
+**Traffic**
+- A flow set to 0 an hour shows the slider at the left.
+- Fixed: a flow cap was lost after loading a save.
+
+**Radar and screens**
+- Fixed: an AMAN pop-out window closed by a replay came back docked after BACK TO LIVE.
+
+**Career**
+- New: the share icon on the replay bar of a past session makes an MP4 video of the replay.
+- Pick the stretch on a timeline that shows the traffic level, separation losses, incidents and go-arounds.
+- Click a mark on the timeline to clip 30 seconds either side of it.
+- Shapes: 16:9, 1:1 and 9:16.
+- Every video plays at 128 times real time, so a 2-hour session is a 56-second video.
+- SHOW: a caption with the airport, date and traffic per hour, measure tools, separation losses and STCA.
+- Only the radar picture is filmed, with the MultiScope ATC logo at the top.
+- Videos are saved in your Videos folder, in MultiScope ATC.
+- POST TO #REPLAYS posts the video in the #replays channel of the MultiScope Discord, with a comment and your name.
+- Videos of up to 3 minutes can be posted. Posted replays are public and deleted after at most 12 months.
+- The video is made with your computer's or graphics card's own H.264 encoder.
+- On Linux without a hardware encoder, you can download Cisco's OpenH264 from the SHARE window.
+
+**Multiplayer**
+- A client whose host goes silent for 5 seconds now reconnects to the same game.
+- A player who reconnects gets their seat back.
+- Fixed: a RESUME pressed for an earlier pause could end a later one.
+
+**Crash reports**
+- Fixed: a crash report could include system events from after the game had closed.
+- Crash reports name the radar layers drawn last before a graphics crash.
+
+---
+
 ## v0.46.15 Patch Notes
 
 Radar and side panel colours, "then" after a speed by voice, a radio training fix, and an area control fix for outbound transfers.
