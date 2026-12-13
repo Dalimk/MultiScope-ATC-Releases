@@ -14,11 +14,11 @@ Climb-outs, the approach order, the flow overload warning and replay take-overs.
 - The AUTO approach controller now coordinates a departure release with the tower when an arrival blocks a SID.
 - Fixed: the AUTO approach controller kept an arrival low under a SID instead of climbing it to its requested level.
 - Fixed: AUTO tower departures climbed through an arrival blocking their SID.
-- An arrival that can no longer wait now goes ahead of arrivals still on their STAR.
-- The AUTO approach controller now gives a climb when staying level would meet traffic sooner.
+- Fixed: the AUTO approach controller sequenced arrivals still on their STAR ahead of an aircraft already cleared for the approach.
+- Fixed: the AUTO approach controller refused a climb that met traffic even when staying level was the worse conflict.
 
 **Traffic**
-- Single sector now uses the multisector rules for the INBOUND FLOW OVERLOAD warning.
+- Fixed: the INBOUND FLOW OVERLOAD warning in single sector appeared for a single delayed arrival.
 - Fixed: with one landing runway, the warning appeared at half load and after lowering the load.
 
 **Career**
