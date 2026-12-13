@@ -11,8 +11,8 @@ This is the curated, plain-English changelog. It highlights what changes for you
 Climb-outs, the approach order, the flow overload warning and replay take-overs.
 
 **Approach**
-- An arrival crossing a departure route low is now climbed above the departures.
 - The AUTO approach controller now coordinates a departure release with the tower when an arrival blocks a SID.
+- Fixed: the AUTO approach controller kept an arrival low under a SID instead of climbing it to its requested level.
 - Fixed: AUTO tower departures climbed through an arrival blocking their SID.
 - An arrival that can no longer wait now goes ahead of arrivals still on their STAR.
 - The AUTO approach controller now gives a climb when staying level would meet traffic sooner.
