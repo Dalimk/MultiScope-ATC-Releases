@@ -6,6 +6,28 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.17 Patch Notes
+
+Arrivals and departures around a climb-out, the approach order, the inbound flow overload warning in single sector, and taking over from a replay.
+
+**Approach**
+- The AUTO approach controller now climbs an arrival that is below a departure climb-out over the departures, when it can still descend in time for its approach.
+- In multisector, when the AUTO approach and tower controllers work them, departures are now released 1000 ft below an arrival kept over their climb-out.
+- Fixed: departures from the AUTO tower climbed to their SID level through an arrival kept over their climb-out.
+- An arrival that can no longer wait (past its base turn, cleared for the approach or on the localizer) now goes ahead at once of arrivals still on their STAR.
+- The AUTO approach controller now gives a climb that meets other traffic when staying at the cleared level would meet traffic sooner or closer.
+
+**Traffic**
+- In single sector, the INBOUND FLOW OVERLOAD warning now follows the same rules as in multisector.
+- Fixed: with one landing runway, the warning appeared at half of the schedule's load, and again right after the load was lowered.
+
+**Career**
+- Taking over from a replay now keeps where each aircraft came from and its requested flight level.
+- Fixed: a flight from Rotterdam taken over from a replay was treated as a Schiphol departure.
+- Fixed: a short flight from Rotterdam to Schiphol taken over from a replay climbed above its requested level.
+
+---
+
 ## v0.46.16 Patch Notes
 
 Replay videos you can save or post on Discord, a new speech recognition model, holding and departure fixes, multiplayer reconnecting, and crash report fixes.
