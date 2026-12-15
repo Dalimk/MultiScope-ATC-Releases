@@ -11,11 +11,12 @@ This is the curated, plain-English changelog. It highlights what changes for you
 Window groups and locks, report requests in a handover, voice in every Academy lesson, quicker pilot calls, area control and AMAN fixes, and go-arounds.
 
 **Controls**
-- By voice, a handover can now carry a report request, for example "contact Amsterdam Approach 121.2, report heading".
-- The pilot then gives the assigned heading on the first call to the next controller.
-- Report requests work for heading, speed and level, alone or together ("report heading and speed").
-- "say heading", "report assigned heading" and "report heading on first contact" are also accepted in a handover.
-- The request can also come before the station: "report heading to Amsterdam Approach 121.2".
+- By voice, "report heading to Amsterdam Approach 121.2" now hands the aircraft over with a report request.
+- The pilot gives the assigned heading on the first call to the next controller.
+- Report requests work for heading, speed and level, alone or together: "report heading and speed to Amsterdam Approach 121.2".
+- A frequency alone also works: "report heading to 121.2".
+- "contact Amsterdam Approach 121.2, report heading on first contact" does the same.
+- "say heading" and "report assigned heading" are accepted as well.
 - The pilot reads the report request back with the frequency.
 - "contact next sector" now hands the aircraft to its next controller.
 - Fixed: "after SUGOL descend FL50" was read back as a level to maintain until SUGOL.
