@@ -17,15 +17,21 @@ Window groups and locks, report requests in a handover, voice in every Academy l
 - "contact next sector" now hands the aircraft to its next controller.
 - Fixed: "after SUGOL descend FL50" was read back as a level to maintain until SUGOL.
 - An arrival cleared for the ILS by voice now goes to the tower without the APP mark on its label.
+- The phraseology book opens instructions with thousands of wordings without a delay.
 - Pilots now call after a shorter silence on the frequency.
 - After a pilot's call that needs your answer, the other pilots wait 7 to 10 seconds.
 - Once you have used push-to-talk, selecting an aircraft no longer holds check-ins.
+- An instruction from the side panel brings that hold back until you use push-to-talk again.
+- With COMMAND OFF, check-ins are no longer held while you select an aircraft or set a value.
 - Fixed: speech recognition on the graphics card was tried again after it had crashed the game.
 
 **Area control (multisector)**
 - An arrival held above crossing traffic now stays above it until that traffic has finished its descent.
 - Fixed: an arrival descended through crossing traffic when handed to approach.
+- A held arrival that ends up a level below the other one is now let go to continue its descent.
+- The arrival above it now follows it down, one level higher.
 - An arrival still held above other traffic at the handover asks approach in COSYS for its level.
+- Fixed: a Rotterdam arrival over FLEVO was handed over at a held level with no level agreed in COSYS.
 - Area control now looks only 60 seconds ahead at approach and tower traffic.
 - The AMAN times arrivals more accurately at every holding stack.
 - In a hold released on request, each aircraft keeps its expected approach time.
@@ -36,6 +42,7 @@ Window groups and locks, report requests in a handover, voice in every Academy l
 - A go-around now crosses each missed approach fix at its published level.
 - Fixed: an aircraft could descend after a go-around.
 - Fixed: the AUTO approach controller planned an arrival on a heading as if it were still on its STAR.
+- When your runway's platform is a level above the parallel runway's, the AUTO approach controller keeps your arrival on the side you set it up on.
 - Fixed: the AUTO approach controller could stop working after a level change close to another aircraft's wake.
 
 **Academy**
@@ -48,6 +55,9 @@ Window groups and locks, report requests in a handover, voice in every Academy l
 - Windows snap to the screen edges, the side panel and each other while you drag them.
 - New: hold Alt and drag the AMAN, DMAN, COSYS or departure list against each other to join them into a group.
 - A group moves, collapses, locks and pops out as one.
+- The group icon on the title bar joins a window to the windows it touches, or takes it out.
+- Holding Alt shows the outline of every group.
+- A collapsed group has one tab, for example "AMAN +2".
 - Dragging an edge between two grouped windows resizes both.
 - Popped-out windows open again in the same places in the next game.
 - Fixed: the COSYS pop-out window did not remember its place on the desktop.
