@@ -8,9 +8,10 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ## v0.46.18 Patch Notes
 
-Window groups and locks, report requests in a handover, voice in every Academy lesson, quicker pilot calls, and area control and go-around fixes.
+Window groups and locks, report requests in a handover, faster voice recognition, voice in every Academy lesson, quicker pilot calls, and area control and go-around fixes.
 
 **Controls**
+- Voice instructions are now recognised about 11 times faster: 13 ms instead of 147 ms.
 - By voice, "report heading to Amsterdam Radar 134.375" now hands the aircraft over with a report request.
 - The pilot gives its heading on the first call to the next controller.
 - Report requests work for heading, speed and level, and with "on first contact" after a handover.
