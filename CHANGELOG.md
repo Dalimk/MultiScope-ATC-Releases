@@ -6,6 +6,68 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.18 Patch Notes
+
+Window groups and locks, report requests with a handover, voice in every Academy lesson, quicker pilot calls, area control and AMAN fixes, and go-arounds.
+
+**Controls**
+- New: "contact Amsterdam Approach 121.2, report heading" is one handover with a report request.
+- Report requests work for heading, speed and level, alone or combined.
+- "say heading", "report assigned heading" and "... on first contact" also work in a handover.
+- The request may come first: "report heading to Amsterdam Approach 121.2".
+- The pilot reads the request back and names the heading, speed or level on the first call to the next controller.
+- "next sector" can be said as the station in a handover.
+- "after SUGOL descend FL50" is now read back as said.
+- Pilots wait 1 to 1.5 seconds of silence before a call (was 2 to 2.5).
+- A call that has waited 30 seconds takes the next short gap.
+- After another pilot's call that needs an answer, the other pilots wait 7 to 10 seconds.
+- Once you have used push-to-talk, selecting an aircraft no longer holds check-ins.
+- With COMMAND OFF, selecting an aircraft or a staged value no longer holds check-ins.
+- An arrival cleared for the ILS by voice alone can now be handed to the tower.
+- The phraseology book opens long lists of wordings quickly.
+- Fixed: speech recognition on the graphics card was tried again after it had crashed or frozen the game.
+
+**Area control (multisector)**
+- The ACC now keeps an arrival above crossing traffic for as long as that traffic is still descending below it.
+- When two held arrivals swap levels, the lower one now continues its descent and the higher one follows it down.
+- An arrival still held above traffic at the hand-over now asks approach for its level in COSYS.
+- The ACC now looks only 60 seconds ahead at approach and tower traffic.
+- Fixed: an arrival at FL120 descended through crossing traffic at FL110 when handed to approach.
+- Fixed: a Rotterdam arrival over FLEVO was handed over without a level agreed in COSYS.
+- The AMAN's holding stack times are re-measured for every runway.
+- The AMAN now times a stack on its own measured time while a departure runway sends traffic over SPL.
+- The AMAN now times an arrival on the direct route the ACC gives it after its entry point.
+- In a hold released on request, each aircraft keeps its expected approach time.
+- Fixed: in a hold released on request, an aircraft still on its way in could be put ahead of one much closer.
+- Fixed: part of TMA 6 between 6000 and 13000 ft counted as area control West airspace.
+
+**Approach**
+- A go-around never descends to a published missed approach level below it.
+- A go-around now crosses each missed approach fix at its published level.
+- The AUTO approach controller no longer plans an arrival on a heading as if it were still on its STAR.
+- The AUTO approach controller keeps your arrival on its own side of the parallel final when its runway's platform is a level higher.
+- Fixed: the AUTO approach controller could stop working after a level change near another aircraft's wake.
+
+**Academy**
+- Voice works in every lesson.
+- The first lesson of each track has a "Your voice" card.
+- A SAY line under the tip gives the words to say, with the callsign in the ICAO alphabet.
+
+**Radar and screens**
+- New: a lock icon on the title bar of the AMAN, DMAN, COSYS, departure list, CIP and quick reference.
+- Window edges snap to the screen, the side panel and other windows while dragged.
+- New: Alt-drag the AMAN, DMAN, COSYS and departure list edge to edge to join them into a group.
+- A group moves, collapses, locks and pops out as one.
+- A group icon on the title bar joins or leaves a group.
+- Holding Alt shows a border round every group.
+- Stretching a grouped window's shared edge also resizes its neighbour.
+- Popped-out windows open again at their places in the next game.
+- The COSYS pop-out window remembers its place on the desktop again.
+- R puts the CIP back at the top centre, unless it is locked.
+- Fixed: Rotterdam departures could appear in the Schiphol departure list.
+
+---
+
 ## v0.46.17 Patch Notes
 
 Climb-outs, the approach order, the flow overload warning and replay take-overs.
