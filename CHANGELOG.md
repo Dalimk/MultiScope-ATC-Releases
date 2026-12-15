@@ -8,62 +8,73 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ## v0.46.18 Patch Notes
 
-Window groups and locks, report requests with a handover, voice in every Academy lesson, quicker pilot calls, area control and AMAN fixes, and go-arounds.
+Window groups and locks, report requests in a handover, voice in every Academy lesson, quicker pilot calls, area control and AMAN fixes, and go-arounds.
 
 **Controls**
-- New: "contact Amsterdam Approach 121.2, report heading" is one handover with a report request.
-- Report requests work for heading, speed and level, alone or combined.
-- "say heading", "report assigned heading" and "... on first contact" also work in a handover.
-- The request may come first: "report heading to Amsterdam Approach 121.2".
-- The pilot reads the request back and names the heading, speed or level on the first call to the next controller.
-- "next sector" can be said as the station in a handover.
-- "after SUGOL descend FL50" is now read back as said.
-- Pilots wait 1 to 1.5 seconds of silence before a call (was 2 to 2.5).
-- A call that has waited 30 seconds takes the next short gap.
-- After another pilot's call that needs an answer, the other pilots wait 7 to 10 seconds.
-- Once you have used push-to-talk, selecting an aircraft no longer holds check-ins.
-- With COMMAND OFF, selecting an aircraft or a staged value no longer holds check-ins.
-- An arrival cleared for the ILS by voice alone can now be handed to the tower.
-- The phraseology book opens long lists of wordings quickly.
-- Fixed: speech recognition on the graphics card was tried again after it had crashed or frozen the game.
+- By voice, a handover can now carry a report request, for example "contact Amsterdam Approach 121.2, report heading".
+- The pilot then gives the assigned heading on the first call to the next controller.
+- Report requests work for heading, speed and level, alone or together ("report heading and speed").
+- "say heading", "report assigned heading" and "report heading on first contact" are also accepted in a handover.
+- The request can also come before the station: "report heading to Amsterdam Approach 121.2".
+- The pilot reads the report request back with the frequency.
+- "contact next sector" now hands the aircraft to its next controller.
+- Fixed: "after SUGOL descend FL50" was read back as a level to maintain until SUGOL.
+- Pilots now call after a shorter silence on the frequency: 1 to 1.5 seconds.
+- A pilot who has waited 30 seconds to call takes the next short gap.
+- After a pilot's call that needs your answer, the other pilots wait 7 to 10 seconds before calling.
+- Once you have used push-to-talk in a game, selecting an aircraft no longer stops pilots from checking in.
+- An instruction from the side panel brings that hold back until you use push-to-talk again.
+- With COMMAND OFF, check-ins are no longer held while you select an aircraft or set a value.
+- An arrival cleared for the ILS by voice now goes to the tower without the APP mark on its label.
+- The phraseology book opens instructions with thousands of wordings without a delay.
+- Fixed: after speech recognition on the graphics card crashed or froze the game, it was tried again in the same session.
 
 **Area control (multisector)**
-- The ACC now keeps an arrival above crossing traffic for as long as that traffic is still descending below it.
-- When two held arrivals swap levels, the lower one now continues its descent and the higher one follows it down.
-- An arrival still held above traffic at the hand-over now asks approach for its level in COSYS.
-- The ACC now looks only 60 seconds ahead at approach and tower traffic.
-- Fixed: an arrival at FL120 descended through crossing traffic at FL110 when handed to approach.
-- Fixed: a Rotterdam arrival over FLEVO was handed over without a level agreed in COSYS.
-- The AMAN's holding stack times are re-measured for every runway.
-- The AMAN now times a stack on its own measured time while a departure runway sends traffic over SPL.
-- The AMAN now times an arrival on the direct route the ACC gives it after its entry point.
-- In a hold released on request, each aircraft keeps its expected approach time.
+- An arrival held above crossing traffic now stays above it until that traffic has finished its descent, also after the handover to approach.
+- Fixed: an arrival held at FL120 descended through crossing traffic at FL110 when handed to approach.
+- A held arrival that ends up a level below the other one is now let go to continue its descent.
+- The arrival above it now follows it down, one level higher.
+- An arrival still held above other traffic at the handover now asks approach in COSYS for the level it is held at.
+- Area control keeps that level from the moment it is asked.
+- Fixed: a Rotterdam arrival over FLEVO was handed over at a held level with no level agreed in COSYS.
+- Area control now looks only 60 seconds ahead at approach and tower traffic.
+- Fixed: area control stopped an arrival at FL100 for an approach aircraft 2.5 minutes away.
+- The AMAN's holding stack times are measured again; several were more than a minute too long.
+- While a departure runway sends its traffic over SPL, the AMAN uses the longer stack times that go with it.
+- The AMAN now times an arrival on the direct route area control gives it after its entry point.
+- Fixed: RIVER arrivals on DENUT 3A reached RIVER about 95 seconds before their AMAN time and were slowed down.
+- In a hold released on request, each aircraft keeps its expected approach time (EAT).
 - Fixed: in a hold released on request, an aircraft still on its way in could be put ahead of one much closer.
-- Fixed: part of TMA 6 between 6000 and 13000 ft counted as area control West airspace.
+- Fixed: part of TMA 6 between 6000 and 13000 ft belonged to area control West instead of approach.
 
 **Approach**
-- A go-around never descends to a published missed approach level below it.
+- A go-around now keeps the altitude it went around at when the published missed approach level is lower.
+- Fixed: an aircraft could descend after a go-around.
 - A go-around now crosses each missed approach fix at its published level.
-- The AUTO approach controller no longer plans an arrival on a heading as if it were still on its STAR.
-- The AUTO approach controller keeps your arrival on its own side of the parallel final when its runway's platform is a level higher.
-- Fixed: the AUTO approach controller could stop working after a level change near another aircraft's wake.
+- Fixed: the AUTO approach controller planned an arrival on a heading as if it were still on its STAR.
+- When your runway's platform is a level above the parallel runway's, the AUTO approach controller keeps your arrival on the side you set it up on.
+- Fixed: the AUTO approach controller could stop working after a level change close to another aircraft's wake.
 
 **Academy**
-- Voice works in every lesson.
+- Push-to-talk now works in every lesson.
 - The first lesson of each track has a "Your voice" card.
-- A SAY line under the tip gives the words to say, with the callsign in the ICAO alphabet.
+- A SAY line under the tip shows the words to say, for example "KLM 1452, turn left heading 270, cleared ILS runway 36R".
+- Callsigns on the SAY line are written as spoken: "Transavia 9 Charlie Alfa".
 
 **Radar and screens**
-- New: a lock icon on the title bar of the AMAN, DMAN, COSYS, departure list, CIP and quick reference.
-- Window edges snap to the screen, the side panel and other windows while dragged.
-- New: Alt-drag the AMAN, DMAN, COSYS and departure list edge to edge to join them into a group.
-- A group moves, collapses, locks and pops out as one.
-- A group icon on the title bar joins or leaves a group.
-- Holding Alt shows a border round every group.
-- Stretching a grouped window's shared edge also resizes its neighbour.
-- Popped-out windows open again at their places in the next game.
-- The COSYS pop-out window remembers its place on the desktop again.
-- R puts the CIP back at the top centre, unless it is locked.
+- New: a lock icon on the title bar of the AMAN, DMAN, COSYS, departure list, QUICK INFO box and quick reference keeps the window in place.
+- Windows now snap to the screen edges, the side panel and each other while you drag them.
+- New: window groups. Hold Alt and drag the AMAN, DMAN, COSYS or departure list against another of them to join them.
+- A group moves, collapses and locks as one.
+- A group pops out of the game's window as one, and docks back as one.
+- Hold Alt and drag a window away from its group to take it out.
+- The group icon on the title bar also joins a window to the windows it touches, or takes it out.
+- Holding Alt shows the outline of every group.
+- A collapsed group has one tab, for example "AMAN +2".
+- Dragging an edge between two grouped windows resizes both.
+- Windows popped out when you leave a game pop out again in the same places in the next game.
+- Fixed: the COSYS pop-out window did not remember its place on the desktop.
+- R now also puts the QUICK INFO box back at the top centre, unless it is locked.
 - Fixed: Rotterdam departures could appear in the Schiphol departure list.
 
 ---
