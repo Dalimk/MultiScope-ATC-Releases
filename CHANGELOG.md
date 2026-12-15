@@ -17,24 +17,26 @@ Window groups and locks, report requests in a handover, faster voice recognition
 - Report requests work for heading, speed and level, and with "on first contact" after a handover.
 - "contact next sector" now hands the aircraft to its next controller.
 - Fixed: "after SUGOL descend FL50" was read back as a level to maintain until SUGOL.
-- An arrival cleared for the ILS by voice now goes to the tower without the APP mark on its label.
-- The phraseology book opens instructions with thousands of wordings without a delay.
+- Fixed: an arrival cleared for the ILS by voice alone was not handed to the tower.
+- Fixed: the phraseology book took seconds to open an instruction with thousands of wordings.
 - Pilots now call after a shorter silence on the frequency.
 - After a pilot's call that needs your answer, the other pilots wait 7 to 10 seconds.
-- Once you have used push-to-talk, selecting an aircraft no longer holds check-ins.
+- Fixed: selecting an aircraft held check-ins after you had used push-to-talk.
 - An instruction from the side panel brings that hold back until you use push-to-talk again.
-- With COMMAND OFF, check-ins are no longer held while you select an aircraft or set a value.
+- Fixed: with COMMAND OFF, selecting an aircraft or setting a value held check-ins.
 - Fixed: speech recognition on the graphics card was tried again after it had crashed the game.
 
 **Area control (multisector)**
 - An arrival held above crossing traffic now stays above it until that traffic has finished its descent.
 - Fixed: an arrival descended through crossing traffic when handed to approach.
-- A held arrival that ends up a level below the other one is now let go to continue its descent.
+- Fixed: a held arrival that ended up a level below the other one stayed level to its IAF.
 - The arrival above it now follows it down, one level higher.
 - An arrival still held above other traffic at the handover asks approach in COSYS for its level.
 - Fixed: a Rotterdam arrival over FLEVO was handed over at a held level with no level agreed in COSYS.
 - Area control now looks only 60 seconds ahead at approach and tower traffic.
-- The AMAN times arrivals more accurately at every holding stack.
+- Fixed: area control stopped an arrival at FL100 for an approach aircraft 2.5 minutes away.
+- Fixed: several AMAN holding stack times were up to 110 seconds too long.
+- Fixed: RIVER arrivals on DENUT 3A reached RIVER about 95 seconds before their AMAN time.
 - In a hold released on request, each aircraft keeps its expected approach time.
 - Fixed: in a hold released on request, an aircraft still on its way in could be put ahead of one much closer.
 - Fixed: part of TMA 6 between 6000 and 13000 ft belonged to area control instead of approach.
@@ -43,7 +45,7 @@ Window groups and locks, report requests in a handover, faster voice recognition
 - A go-around now crosses each missed approach fix at its published level.
 - Fixed: an aircraft could descend after a go-around.
 - Fixed: the AUTO approach controller planned an arrival on a heading as if it were still on its STAR.
-- When your runway's platform is a level above the parallel runway's, the AUTO approach controller keeps your arrival on the side you set it up on.
+- Fixed: the AUTO approach controller could send your arrival across both parallel finals to the other downwind.
 - Fixed: the AUTO approach controller could stop working after a level change close to another aircraft's wake.
 
 **Academy**
