@@ -6,6 +6,40 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.19 Patch Notes
+
+Approach spacing and landing estimates, area control holding and headings, AMAN slots on semi-active runways, separation scoring, career replays and smoother busy sessions.
+
+**Area control (multisector)**
+- Fixed: an arrival slowed for its expected approach time left its holding stack and joined it again every few seconds.
+- Fixed: the AMAN showed a delay of 0 for an arrival still being slowed for its slot.
+- Area control now uses headings from 5 to 90 degrees at any distance to absorb a delay.
+- Area control now decides to hold an arrival just before handing it to approach.
+- Fixed: an arrival far ahead of its slot was only slowed down instead of given a heading.
+
+**Approach**
+- Fixed: the AUTO approach controller predicted landing times on downwinds and base turns several seconds off.
+- Fixed: arrivals on a downwind could be planned up to 25 seconds early.
+- Fixed: the AUTO approach controller slowed arrivals on the final again and again for gaps of a second or less.
+- Fixed: the AUTO approach controller slowed arrivals on a long final by more than they needed.
+- Behind a wake gap, an arrival is now slowed only when it would land within 1 second of the wake minimum.
+- A late arrival is now turned back onto a straight base when that saves at least 20 seconds.
+- Fixed: two arrivals could each wait for the other to move and lose separation.
+- Fixed: an arrival too low for the departures' climb-out level could be sent across the field and turned in far out.
+- Fixed: arrivals to a semi-active runway had no AMAN slot.
+- Fixed: an arrival behind a GA arrival to a semi-active runway was planned as if the GA arrival were not there.
+
+**Radar and screens**
+- Busy sessions run more smoothly: the AUTO approach controller's slowest moments take less than half as long.
+
+**Career**
+- Fixed: a loss of separation could be scored for an aircraft climbing or descending to its cleared level while still 1000 ft or more from the other.
+- Fixed: sessions continued from a save had no replay.
+- Fixed: sessions that ended in a crash lost their replay.
+- Fixed: changing the interface colours started the session's replay again from that moment.
+
+---
+
 ## v0.46.18 Patch Notes
 
 Window groups and locks, report requests in a handover, faster voice recognition, voice in every Academy lesson, quicker pilot calls, and area control and go-around fixes.
