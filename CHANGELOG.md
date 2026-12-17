@@ -6,6 +6,16 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.19.1 Patch Notes
+
+Area control sequencing for arrivals that have already flown over their IAF.
+
+**Area control (multisector)**
+- Fixed: an arrival vectored after flying over its IAF was still sequenced as if it had to cross that IAF.
+- Fixed: such an arrival could be given an AMAN slot for that IAF again.
+
+---
+
 ## v0.46.19 Patch Notes
 
 Approach spacing and landing estimates, area control holding and headings, AMAN slots on semi-active runways, separation scoring, career replays and smoother busy sessions.
