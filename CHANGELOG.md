@@ -6,6 +6,70 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.20 Patch Notes
+
+Trails and a heatmap in shared replay videos, full-screen pop-out windows, a separate STCA chime, a pause while a player joins, Academy reminders and many fixes to the AUTO controllers.
+
+**Controls**
+- The word COMMAND next to its switch is white while ON and grey while OFF.
+- Fixed: a heading typed on the TID above 360 was sent as a different heading.
+
+**Area control (multisector)**
+- Fixed: an arrival already sent direct to its IAF was not turned to an agreed COSYS Inbound Procedure waypoint.
+- The AMAN runway list now shows each arrival's estimated landing time, checked again as it passes its stack fix.
+- The runway allocator in the label flashes when an arrival handed to approach is planned for a runway other than its stack's usual one.
+
+**Approach**
+- Fixed: the AUTO approach controller ignored a speed already given when predicting where an aircraft would be.
+- Fixed: the AUTO approach controller took back its own expedite at the next sweep.
+- Fixed: two arrivals kept at the same level over a departure climb-out could meet.
+- Fixed: an arrival kept high over a departure climb-out was sometimes given no way down.
+- Fixed: an approach clearance was lost after a COSYS Inbound Procedure waypoint.
+- Fixed: a COSYS sector request between two players showed on every screen.
+- COSYS requests between players are answered APPROVE, COUNTER or DENY.
+
+**Traffic**
+- Fixed: turning one of two diverging departures towards the other ended the wait for radar separation.
+
+**Academy**
+- Basic training 1 to 4 remind you once when an instruction is late, for 5 points.
+- Steps you work on your own say "Now on your own." and carry a note about reminders.
+- New cards for a forgotten approach clearance, an approach given too high, a cancelled approach and a go-around.
+- An instruction that puts a slip right, or turns back to what the aircraft had before, no longer brings a card.
+- The CONTROLS lesson has cards for the COMMAND switch and Auto Label Update, and marks the controls to press on each device.
+- Flight levels are written as FL everywhere and instructions show in amber.
+- Waits fast forward at 8x.
+- Many lesson texts are clearer, including the wake turbulence card.
+
+**Radar and screens**
+- The popped-out AMAN, DMAN, COSYS and departure list can go full screen on another monitor.
+- A locked pop-out window blinks its lock when you try to move it.
+- The STCA warning now has its own calmer chime.
+- The loss of separation alarm says "conflict" once instead of twice.
+- An inbound to your airport still with area control has a full grey label.
+- Arrivals are blue and departures amber in the schedule chart, the traffic bar and the AMAN and DMAN charts.
+- The default SID line colour is amber and the STAR line blue.
+
+**Career**
+- SHARE can draw trails behind every aircraft, coloured by flow, or a heatmap of where the traffic flew.
+- Shared videos are saved at full quality, with a smaller copy posted to Discord.
+- SHARE has more display options, including white labels and label backgrounds.
+- Measuring lines show in replays.
+- A SHARE button in the sessions list.
+
+**Multiplayer**
+- The game pauses while a player joins, showing each joining player's loading progress.
+- Fixed: a joining player's departure list could show different SIDs than the host's.
+- Fixed: a GA runway's ILS could stay hidden for a joined player.
+- Fixed: taking over a position left the previous player's transfers to be released again by hand.
+
+**Crash reports**
+- F8 reports tag your Discord account when it is connected.
+- Reports include the session's score log.
+- Fixed: a slow Windows microphone could freeze the game.
+
+---
+
 ## v0.46.19.1 Patch Notes
 
 Area control sequencing for arrivals that have already flown over their IAF.
