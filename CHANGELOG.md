@@ -17,8 +17,8 @@ Rejoining after a go-around, new voice phrases, COSYS in the multiplayer pause, 
 
 **Approach**
 - An arrival that went around and is given a landing runway rejoins its route at the clearance limit.
-- "Vectors for runway 18R" assigns the runway without the ILS.
-- An arrival told to expect another runway asks you to confirm it.
+- "Vectors for runway 18R" is now understood without "ILS".
+- A pilot given vectors or told to expect another runway may ask you to confirm it.
 - A pilot always reads back a runway change with the runway.
 - "18 track miles to touchdown" is understood and acknowledged.
 - The ATIS letter can be said as "information", "ATIS" or "weather", also next to instructions.
