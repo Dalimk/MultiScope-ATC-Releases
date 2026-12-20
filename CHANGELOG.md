@@ -6,6 +6,43 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.21 Patch Notes
+
+Rejoining after a go-around, new voice phrases, COSYS in the multiplayer pause, a double click measuring line and a safer start in full screen.
+
+**Controls**
+- A double click on the map starts a measuring line.
+- A double click held and dragged draws a temporary measuring line.
+- Fixed: the procedures sheet did not fit the screen at a larger interface scale.
+
+**Approach**
+- An arrival that went around and is given a landing runway rejoins its route at the clearance limit.
+- "Vectors for runway 18R" assigns the runway without the ILS.
+- An arrival told to expect another runway asks you to confirm it.
+- A pilot always reads back a runway change with the runway.
+- "18 track miles to touchdown" is understood and acknowledged.
+- The ATIS letter can be said as "information", "ATIS" or "weather", also next to instructions.
+- COSYS Departure Release: a departure from EHRD 24 turned left can be released no higher than FL050.
+- The COSYS position switch works while the game is paused.
+
+**Traffic**
+- Fixed: in REAL WORLD traffic, departures that had flown stayed on the departure list after midnight.
+
+**Career**
+- Replays show the runway Rotterdam was using at the time.
+
+**Multiplayer**
+- A host who started alone now also pauses while the first player joins.
+- COSYS requests and position changes now work while the game is paused.
+- Fixed: the pause could keep waiting for a player who had given away their last position.
+
+**Crash reports**
+- The game opens in the saved window mode.
+- A start in full screen that hangs restarts once in a window.
+- The loading screen names the start-up step that is running.
+
+---
+
 ## v0.46.20 Patch Notes
 
 Trails and a heatmap in shared replay videos, full-screen pop-out windows, a separate STCA chime, a pause while a player joins, Academy reminders and many fixes to the AUTO controllers.
