@@ -6,6 +6,37 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.22 Patch Notes
+
+The REAL WORLD hour jump with traffic in place, a time limit on the multiplayer pause, pilots calling in during more Academy lessons and voice fixes.
+
+**Controls**
+- "Turn left by five" and "turn right by five" are understood without "degrees".
+- Fixed: the letter J in a callsign was often heard as "juil" and the call refused.
+
+**Traffic**
+- The REAL WORLD hour jump now starts the hour with its traffic already in place, as a new game does.
+- The hour jump asks you to confirm it first and starts the hour paused.
+- Fixed: the hour jump could play the same hour again.
+
+**Academy**
+- Pilots call you in Basic training 4, 5 and 6.
+- New On the radio and Pending aircraft cards in Basic training 4.
+- Advanced training 1's Joined too close and Not 1000 ft apart cards step back far enough to put the mistake right.
+- Clearer cards in the COSYS Outbound transfer lesson.
+
+**Career**
+- The session report's summary lines are plainer.
+
+**Multiplayer**
+- The REAL WORLD hour jump works in multiplayer, with every player loading the new hour.
+- A pause has a time limit once a player has pressed RESUME: after 5 minutes the players who have not are moved to spectators.
+- Pressing the pause key again takes your RESUME back.
+- An idle player's positions go to AUTO after 5 minutes.
+- Fixed: a player who joined while the game was paused got no positions and held the pause.
+
+---
+
 ## v0.46.21 Patch Notes
 
 Rejoining after a go-around, new voice phrases, COSYS in the multiplayer pause, a double click measuring line and a safer start in full screen.
