@@ -6,6 +6,21 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.22.1 Patch Notes
+
+SHARE while looking back, private crash reports and a crash fix for Windows on ARM.
+
+**Career**
+- SHARE now also works while looking back, in a game and from the session report.
+- The SHARE button sits next to the speed button on the replay bar.
+- Fixed: an undocked TID, LID or BID was visible in a video shared from the sessions list.
+
+**Crash reports**
+- Crash reports now go to a private channel that only the developers can read.
+- Fixed: the game could close by itself on Windows on ARM.
+
+---
+
 ## v0.46.22 Patch Notes
 
 The REAL WORLD hour jump with traffic in place, a time limit on the multiplayer pause, pilots calling in during more Academy lessons and voice fixes.
