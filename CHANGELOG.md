@@ -6,6 +6,22 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.23 Patch Notes
+
+Rodger and Wilko can read their Academy lines aloud, and voice instructions with a condition work better.
+
+**Controls**
+- "200 knots until 10 miles and 180 knots until 6 miles" is now flown as two speeds, one after the other.
+- "After AM240 contact arrival" now transfers the aircraft once it has passed the fix.
+- Fixed: an instruction was flown at once when its "after" or "when" condition was not understood. The pilot now asks for it again.
+- Fixed: an aircraft could be told to hold at a fix without a published hold and never left it.
+
+**Academy**
+- Rodger and Wilko can read their lines aloud, each in their own voice: click the speaker icon next to the name.
+- New settings under ACADEMY VOLUME: TYPING SOUND, INSTRUCTOR VOLUME and INSTRUCTOR SPEED.
+
+---
+
 ## v0.46.22.1 Patch Notes
 
 SHARE while looking back, private crash reports and a crash fix for Windows on ARM.
