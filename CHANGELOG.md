@@ -31,7 +31,7 @@ Speeds, levels, headings and transfers with a condition can now be given from th
 
 **Traffic**
 - Fixed: an aircraft could go slightly through its cleared level and cause a sector violation.
-- Fixed: a departure still rolling on the runway could cause a wake turbulence loss for an aircraft landing beside it.
+- Fixed: a departure's take-off roll could cause a wake turbulence loss for an aircraft landing beside that runway.
 - Fixed: a departure could skip the first fix of its SID right after take-off.
 
 **Radar and screens**
