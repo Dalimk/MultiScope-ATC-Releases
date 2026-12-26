@@ -6,6 +6,42 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.24 Patch Notes
+
+Speeds, levels, headings and transfers with a condition can now be given from the panels, as you could already do by voice.
+
+**Controls**
+- New UNTIL, WITH and AFTER choices on the LID, BID, TID and FID, next to THEN.
+- A speed can end or start at a fix, at a level or once established. It can also end at a distance on final.
+- A level can be given with expedite, a rate or a crossing restriction, or after a fix.
+- A heading can be given after a fix or a level.
+- REL can wait: press THEN (after a direct) or WITH (after a level) first, then REL and EXE.
+- With APP staged, REL sends the aircraft to the tower once it is established.
+- An X on the button removes only the condition.
+- Handing an aircraft to the wrong unit by voice now shows who is next.
+- Fixed: a hold staged together with a THEN chain was sent without the chain.
+- Fixed: the route preview jumped to a direct right after picking a fix with THEN.
+- Fixed: an expedite or rate given with a level could be lost before the climb or descent began.
+- Fixed: an instruction waiting for an altitude might never be carried out after a QNH change.
+
+**Approach**
+- The runway heading is now in the heading list of a departure release.
+- Fixed: an arrival given an instruction for a fix after SPL held at SPL and never reached that fix.
+- Fixed: a waiting transfer to the tower stayed active after the approach was cancelled.
+
+**Traffic**
+- Fixed: an aircraft could go slightly through its cleared level and cause a sector violation.
+- Fixed: a departure still rolling on the runway could cause a wake turbulence loss for an aircraft landing beside it.
+- Fixed: a departure could skip the first fix of its SID right after take-off.
+
+**Radar and screens**
+- RTE now shows the route of a departure on a heading up to its exit fix.
+
+**Career**
+- Fixed: the video codec download for SHARE failed on Linux and SteamOS.
+
+---
+
 ## v0.46.23 Patch Notes
 
 Rodger and Wilko can read their Academy lines aloud, and voice instructions with a condition work better.
