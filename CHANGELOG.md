@@ -6,6 +6,27 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.46.25 Patch Notes
+
+Fixes for the AUTO approach controller, arrivals that never called in, and Rotterdam inbounds on a direct.
+
+**Controls**
+- "Landing runway 06" is now understood, the same as "expect runway 06".
+
+**Approach**
+- AUTO approach now checks for traffic before it turns an arrival in.
+- Fixed: AUTO approach kept changing the landing order of two arrivals close to the final.
+- Fixed: AUTO approach could turn an arrival in just in front of another one on final.
+- Fixed: AUTO approach could send an aircraft around for an arrival that was still turning.
+- Fixed: a coordinated direct for a Rotterdam inbound was ended right after it was agreed.
+- Fixed: an inbound was never transferred to approach after its coordinated direct had ended.
+
+**Traffic**
+- Fixed: an arrival given an instruction from a panel before its first call never called in, and UCO stayed greyed out.
+- Saved games with such an arrival are repaired when you load them.
+
+---
+
 ## v0.46.24 Patch Notes
 
 Speeds, levels, headings and transfers with a condition can now be given from the panels, as you could already do by voice.
