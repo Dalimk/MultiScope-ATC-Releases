@@ -8,55 +8,56 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ## v0.47.0 Patch Notes
 
-A new multiplayer start screen and lobby, a new LOAD GAME screen, a rank card in the career and a tidier CONTROLS page.
+New multiplayer lobby, LOAD GAME screen, career rank card and measure line settings.
 
 **Controls**
-- The CONTROLS page now has six groups: MOUSE, MEASURE, AIRCRAFT, RADAR, WINDOWS and GAME.
-- The button and the key for measure lines can now be changed.
-- Starting a measure line by dragging or by a double click can be switched on or off. Double click is off by default.
-- Holding the right mouse button no longer starts a measure line.
-- SETUP on the TID now works while paused.
-- Say "direct TIDVO" to an arrival that is no longer on its approach, and the pilot asks you to confirm the runway. "Affirm" flies the direct.
-- Fixed: a check-in interrupted by push-to-talk could be lost with automatic UCO on.
-- Fixed: a settings search showed EDIT ON RADAR buttons that had nothing to do with it.
+- CONTROLS is split into MOUSE, MEASURE, AIRCRAFT, RADAR, WINDOWS and GAME.
+- New: change the measure line shortcuts under MEASURE.
+- New: DRAG and DOUBLE CLICK switches for measure lines. DOUBLE CLICK is off by default.
+- Removed: holding the right mouse button to start a measure line.
+- SETUP on the TID works while paused.
+- The pilot asks you to confirm the runway if you say "direct TIDVO" to an arrival taken off its approach.
+- Answer "affirm" to give the runway and the direct.
+- Fixed: a check-in interrupted by push-to-talk was lost with automatic UCO on.
+- Fixed: a settings search always showed every EDIT ON RADAR button.
 
 **Approach**
-- With 36C departing, AUTO approach no longer takes arrivals from ARTIP for runway 27 past the threshold.
-- Fixed: the game could freeze while AUTO approach was working.
-- Fixed: AUTO approach kept some departures low under arrivals that stayed much higher.
-- Fixed: a departure release could be given with a level of 1000 ft.
+- AUTO approach ends the S-turns from ARTIP to runway 27 at the threshold when 36C is used for departures.
+- Fixed: the game could freeze with AUTO approach.
+- Fixed: AUTO approach kept departures low under arrivals far above them.
+- Fixed: a departure release could be given for 1000 ft.
 
 **Traffic**
-- Single sector no longer has flights between Schiphol and Rotterdam.
-- An ILS clearance no longer excuses a sector violation in a neighbour's airspace or in a transfer buffer.
-- Fixed: at a high QNH, the top of the buffer between Schiphol and Rotterdam was too low.
+- Removed: flights between Schiphol and Rotterdam in single sector.
+- Fixed: an ILS clearance prevented sector violations in a neighbour's airspace and in transfer buffers.
+- Fixed: the top of the buffer between Schiphol and Rotterdam was too low at a high QNH.
 
 **Radar and screens**
-- LOAD GAME is a new screen with a map, the score and the traffic of each save.
-- LOAD GAME can show a heatmap of where the traffic flew, for games saved from this version on.
-- All notifications now have the same look and appear at the top centre.
-- The menu windows are all the same size.
-- The search field in the settings is now above the page buttons.
+- New LOAD GAME screen with a map, score and traffic figures for each save.
+- New: a traffic heatmap on LOAD GAME, for games saved in v0.47.0 or later.
+- Notifications share one style and appear at the top centre.
+- All menu windows are the same size.
+- The settings search is above the page buttons.
 
 **Career**
-- New rank card with the epaulettes of all ranks and your progress to the next one.
-- XP is now called EXPERIENCE.
+- New rank card with the epaulettes of all ranks.
+- XP is renamed to EXPERIENCE.
 
 **Multiplayer**
-- One start screen lists all sessions, online and on the local network.
-- Pick a session to see its airport, the runways in use and who works which position.
-- The lobby is now one screen with players, positions, friends and session settings. It is also in the pause menu.
-- Steam and local network players can play in the same session.
-- A new session always starts as INVITE ONLY.
-- In an INVITE ONLY lobby, only the host can invite players.
-- When the host leaves the lobby, the next player becomes the host and everyone keeps their positions.
-- A player you decline can no longer keep asking to join.
-- A player invited by the host joins without asking.
-- The lock button is gone.
-- Fixed: a player was sent to the menu when the host and the next host had both left.
+- New start screen with online and local network sessions in one list.
+- Select a session to see its airport, runways and positions.
+- New lobby screen, also in the pause menu.
+- Steam and local network players can join the same session.
+- New sessions start as INVITE ONLY.
+- Only the host can invite players to an INVITE ONLY session.
+- If the host leaves the lobby, the next player becomes host. Everyone keeps their positions.
+- Declined players cannot ask to join again unless they are invited.
+- Players invited by the host join without a request.
+- Removed: the lock button.
+- Fixed: a player was sent to the menu when the host and the next host both left.
 
 **Crash reports**
-- Fixed: the game could close on Linux when speech recognition did not work on the graphics card.
+- Fixed: the game could close on Linux if speech recognition failed on the graphics card.
 
 ---
 
