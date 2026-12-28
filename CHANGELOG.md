@@ -16,8 +16,8 @@ New multiplayer lobby, LOAD GAME screen, career rank card and measure line setti
 - New: DRAG and DOUBLE CLICK switches for measure lines. DOUBLE CLICK is off by default.
 - Removed: holding the right mouse button to start a measure line.
 - SETUP on the TID works while paused.
-- The pilot asks you to confirm the runway if you say "direct TIDVO" to an arrival taken off its approach.
-- Answer "affirm" to give the runway and the direct.
+- After a go-around or a cancelled approach, a direct to an approach fix by voice needs a runway. If you leave it out, the pilot asks, for example "confirm vectors runway 27".
+- Say "affirm" and the pilot flies to the fix for that runway.
 - Fixed: a check-in interrupted by push-to-talk was lost with automatic UCO on.
 - Fixed: a settings search always showed every EDIT ON RADAR button.
 
