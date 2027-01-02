@@ -8,6 +8,8 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ## v0.47.1 Patch Notes
 
+First of all, a Happy New Year! Thank you for playing, for all your reports and for your continuous support. Together we will create an awesome MultiScope year.
+
 Fixes for holding stacks, runway changes, AUTO approach and voice, and a new points balance in multisector.
 
 **Controls**
