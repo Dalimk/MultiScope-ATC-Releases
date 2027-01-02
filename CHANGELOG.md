@@ -6,6 +6,91 @@ This is the curated, plain-English changelog. It highlights what changes for you
 
 ---
 
+## v0.47.1 Patch Notes
+
+Fixes for holding stacks, runway changes, AUTO approach and voice, and a new points balance in multisector.
+
+**Controls**
+- New: the pilot asks "confirm right heading two seven zero" if a turn goes much the long way round.
+- New: say "the long way round" with the turn and the pilot does not ask.
+- New: the pilot asks "confirm climb" if you climb an arrival above FL100 while it is with approach.
+- The voice bar is amber for both questions.
+- New: the TID has a PRES key after you press HDG. It enters the heading the aircraft is flying.
+- The heading list opens at the heading the aircraft is flying.
+- The heading list always has a selected heading, shown to the degree.
+- The Remote TID page says so when the firewall blocks port 8781.
+- Fixed: the Remote TID refused a browser on the same PC.
+- Fixed: a speed without the word "speed" was ignored, as in "heading two seventy, two twenty knots".
+- Fixed: the pilot asked for the speed when "speed two hundred" was heard as "speed hundred".
+- Fixed: "heading two hundred and ten" was read as 200, and "flight level one hundred and fifty" as FL100.
+- Fixed: "direct ARTIP then heading two seventy" gave the direct and the heading at once.
+- Fixed: "descend flight level one fifty then reduce speed" reduced the speed at once.
+- Fixed: "turn right, I say again, right heading two seven zero" was read as a request to repeat.
+
+**Area control (multisector)**
+- Arrivals from two different stacks can swap landing slots on the same runway.
+- After a runway change is approved, arrivals already in the air are planned on the new runway too.
+- In a runway change, the old runway takes arrivals until the first slot on the new one.
+- Fixed: every arrival behind a holding aircraft joined the stack, even with little delay.
+- Fixed: arrivals descended to FL070 before joining a stack and had to climb through the aircraft in it.
+- Fixed: an arrival joining a stack always went on top, even if it was closer to the fix.
+- Fixed: expected approach times in a stack could move hours ahead.
+- Fixed: an arrival could join a stack on a heading and fly away from the fix.
+- Fixed: aircraft on their way to a stack did not move up into an earlier free landing slot.
+- Fixed: area control turned an early arrival several times to lose one delay.
+- Fixed: an arrival could stop its descent for slower traffic ahead to the same IAF and be handed over too high.
+- Fixed: arrivals lost time they did not need to lose after one of two landing runways closed.
+- Fixed: the landing runway in use could stand empty just before a second one opened.
+
+**Approach**
+- REDUCED INBOUND FLOW gives the time the runway closes, for example "REMOVE ARR RWY 18C AT 20:55".
+- In Offline Real World, INBOUND FLOW OVERLOAD comes half an hour before a peak lands, with the time the runway opens.
+- The requests to add or remove a departure runway also give a time.
+- Fixed: COSYS did not ask for a transfer level when an arrival would be handed over above FL100.
+- Fixed: an agreed transfer level overruled the level an aircraft got in a holding stack. It is cancelled when the aircraft joins the stack.
+- Fixed: an arrival could land on a new landing runway before it was open.
+- Fixed: when you play arrival, the AUTO feeder handed over aircraft on an S-turn while they were flying away from the field.
+- Fixed: when you play arrival, the AUTO feeder sped up late arrivals to 250 knots.
+- Fixed: when you play arrival, the AUTO feeder descended arrivals early and climbed them again for departures.
+- Fixed: the AUTO feeder could hand over an arrival at FL060 instead of FL050.
+- Fixed: the AUTO feeder kept arrivals above the departures when the QNH was below 1013.
+- Fixed: AUTO approach held departures low under descending arrivals they could climb over.
+- Fixed: AUTO approach could stop a departure at the level of other traffic.
+- Fixed: an AUTO arrival could wait for another aircraft that had no room to move.
+- Fixed: after TAKE OVER in a replay, AUTO approach could put an arrival in front of yours.
+- Fixed: you could get a sector violation inside the purple line of the 36R Area.
+- Fixed: Rotterdam traffic stopped above the 36R Area stayed at that level until the delegation ended.
+- Fixed: a pilot too high for the glideslope said "unable to intercept the localizer".
+
+**Traffic**
+- Multisector: two medium aircraft get take-off slots 60 seconds apart instead of 90 if their SIDs split early.
+- Multisector: departures held at the gate leave in an order that mixes their SIDs.
+
+**Academy**
+- The lesson tells you when a transfer is refused because of the aircraft's heading.
+- Fixed: a lesson could refuse an instruction it had asked for earlier.
+- Fixed: Basic training 4 sent SAS1543 back to its route before EZY3226 had turned away.
+
+**Radar and screens**
+- Text in search fields is shown in capitals.
+- Fixed: the conflict lines could disappear up to 4 seconds before the loss of separation rings came on.
+- Fixed: menus and panels were mirrored on computers set to Arabic, Hebrew or Persian.
+
+**Career**
+- Multisector: a landing gives 5 points for the feeder's part and 12 for the arrival part.
+- Multisector: a departure or a transfer to Rotterdam always gives 5 points.
+- Multisector: one feeder or one arrival position earns about the same in a busy hour, also for your rank and experience.
+- Multisector: every extra position you hold earns more.
+- Earlier sessions keep their score and experience.
+
+**Multiplayer**
+- Fixed: a pilot's voice changed when one player handed the aircraft to another.
+
+**Crash reports**
+- A crash report says why the game log is missing.
+
+---
+
 ## v0.47.0 Patch Notes
 
 New multiplayer lobby, LOAD GAME screen, career rank card and measure line settings.
